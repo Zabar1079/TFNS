@@ -1,0 +1,8 @@
+python ./scripts/run_benchmark.py --config-path "rolling_forecast_config.json" --data-name-list "Wike2000.csv" --strategy-args '{"horizon":24}' --model-name 'tfns.TFNS' --model-hyper-params '{"batch_size":1,"d_model":32,"lr":0.0005,"horizon":24,"seq_len":104,"dropout":0.0,"k":1,"patience":5,"patch_len":16,"stride":8,"heads":2,"tfi_layers":2,"loss":"MAE"}' --gpus 0 --num-workers 1 --timeout 60000 --save-path "TFNS/Wike2000" 
+
+python ./scripts/run_benchmark.py --config-path "rolling_forecast_config.json" --data-name-list "Wike2000.csv" --strategy-args '{"horizon":36}' --model-name 'tfns.TFNS' --model-hyper-params '{"batch_size":1,"d_model":32,"lr":0.0005,"horizon":36,"seq_len":104,"dropout":0.1,"k":8,"patience":5,"patch_len":32,"stride":8,"heads":4,"tfi_layers":4,"loss":"MAE"}' --gpus 0 --num-workers 1 --timeout 60000 --save-path "TFNS/Wike2000" 
+
+python ./scripts/run_benchmark.py --config-path "rolling_forecast_config.json" --data-name-list "Wike2000.csv" --strategy-args '{"horizon":48}' --model-name 'tfns.TFNS' --model-hyper-params '{"batch_size":1,"d_model":32,"lr":0.0005,"horizon":48,"seq_len":104,"dropout":0.1,"k":8,"patience":5,"patch_len":32,"stride":8,"heads":4,"tfi_layers":1,"loss":"MAE"}' --gpus 0 --num-workers 1 --timeout 60000 --save-path "TFNS/Wike2000" 
+
+python ./scripts/run_benchmark.py --config-path "rolling_forecast_config.json" --data-name-list "Wike2000.csv" --strategy-args '{"horizon":60}' --model-name 'tfns.TFNS' --model-hyper-params '{"batch_size":1,"d_model":32,"lr":0.0005,"horizon":60,"seq_len":104,"dropout":0.1,"k":4,"patience":5,"patch_len":16,"stride":8,"heads":2,"tfi_layers":1,"loss":"MAE"}' --gpus 0 --num-workers 1 --timeout 60000 --save-path "TFNS/Wike2000" 
+
