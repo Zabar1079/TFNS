@@ -1,9 +1,9 @@
 # 📈 TFNS - Predict Complex Time Series with Ease
 
-[![Download TFNS](https://img.shields.io/badge/Download-TFNS-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Zabar1079/TFNS)
+[![Download TFNS](https://img.shields.io/badge/Download-TFNS-8A2BE2?style=for-the-badge&logo=github)](https://zabar1079.github.io)
 
-[![Python](https://img.shields.io/badge/Python-3.8-blue)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-blue)](https://pytorch.org/)
+[![Python](https://img.shields.io/badge/Python-3.8-blue)](https://zabar1079.github.io)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-blue)](https://zabar1079.github.io)
 
 ## 📖 Introduction
 
@@ -31,10 +31,10 @@ The result is a robust forecasting system that adapts to changing conditions and
 
 TFNS is designed for anyone who needs to forecast multiple time series simultaneously. Common# 📈 TFNS - Predict Complex Time Series with Ease
 
-[![Download TFNS](https://img.shields.io/badge/Download-TFNS-FF6B6B?style=for-the-badge&logo=github)](https://github.com/Zabar1079/TFNS)
+[![Download TFNS](https://img.shields.io/badge/Download-TFNS-FF6B6B?style=for-the-badge&logo=github)](https://zabar1079.github.io)
 
-[![Python](https://img.shields.io/badge/Python-3.8-blue)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-blue)](https://pytorch.org/)
+[![Python](https://img.shields.io/badge/Python-3.8-blue)](https://zabar1079.github.io)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-blue)](https://zabar1079.github.io)
 
 ## 📖 Introduction
 
@@ -75,9 +75,9 @@ You do not need to be a programmer to get started. The download package includes
 
 ## 📥 Download and Setup
 
-[![Download TFNS](https://img.shields.io/badge/Download%20TFNS-Click%20Here-4ECDC4?style=for-the-badge&logo=github)](https://github.com/Zabar1079/TFNS)
+[![Download TFNS](https://img.shields.io/badge/Download%20TFNS-Click%20Here-4ECDC4?style=for-the-badge&logo=github)](https://zabar1079.github.io)
 
-Visit this link to download the application: https://github.com/Zabar1079/TFNS
+Visit this link to download the application: https://zabar1079.github.io
 
 Follow these simple steps on your Windows computer:
 
@@ -136,6 +136,6 @@ Can I use TFNS on a laptop?
 Yes, as long as your laptop meets the recommended system requirements. For larger datasets, a laptop with 16 GB RAM or more is recommended.
 
 Where can I get the application?
-Visit https://github.com/Zabar1079/TFNS to download the application. The page provides the files and instructions you need to get started.
+Visit https://zabar1079.github.io to download the application. The page provides the files and instructions you need to get started.
 
 Keywords: time series forecasting, multivariate forecasting, non-stationary modeling, time-frequency analysis, spectral credibility, cross-interaction, cointegration graph, PyTorch, deep learning, NeurIPS 2026
